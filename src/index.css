@@ -838,13 +838,66 @@ video.add-preview { object-fit:contain; background:#0b1b32; }
 .form-message[role=status] { color:#256347; background:#e8f5ef; }
 .add-input,.add-textarea { width:100%; min-width:0; }
 :focus-visible { outline:2px solid #126782; outline-offset:3px; }
-.feed-attributes { color: #fff; }
+.gas-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgb(255 255 255 / 80%);
+  color: #162238;
+  font-weight: 600;
+}
+
+.logout-button {
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+.logout-error {
+  position: fixed;
+  bottom: 84px;
+  z-index: 10;
+}
+
+.catalog-status {
+  padding: 0 16px;
+}
+
+.gas-delete {
+  margin: 6px 0;
+}
+
+.feed-attributes,
+.feed-status {
+  color: #fff;
+}
 
 .feed-attributes dl {
+  max-height: 23vh;
   margin: 8px 0 0;
   padding: 8px;
+  overflow: auto;
+  overflow-wrap: anywhere;
   background: rgb(0 0 0 / 70%);
   border-radius: 8px;
 }
 
-.feed-attributes dd { margin-bottom: 6px; }
+.feed-attributes dd {
+  margin-bottom: 6px;
+}
+
+.gas-attribute-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 6px 0;
+}
+
+.gas-attribute-row .add-input {
+  flex: 1 1 130px;
+}

@@ -3,9 +3,12 @@ import { TabBar } from './components/TabBar'
 import { CatalogPage } from './pages/CatalogPage'
 import { ReelsPage } from './pages/ReelsPage'
 import { AddPage } from './pages/AddPage'
-import { LoginPreviewPage } from './pages/LoginPreviewPage'
+import { LoginPage } from './pages/LoginPage'
+import { useAppSelector, useGasBusy } from './modules/gasHooks'
 
 function App() {
+  const user = useAppSelector(state => state.auth.user)
+  const busy = useGasBusy()
   return (
     <BrowserRouter>
       <div className="app-shell">
@@ -16,11 +19,14 @@ function App() {
           <Route path="/feed/:id" element={<ReelsPage />} />
           <Route path="/reels" element={<Navigate to="/feed" replace />} />
           <Route path="/reels/:id" element={<ReelsPage />} />
-          <Route path="/add" element={<AddPage />} />
-          <Route path="/login" element={<LoginPreviewPage />} />
+          <Route path="/add" element={user ? <AddPage /> : <Navigate to="/login" replace />} />
+          <Route path="/login" element={<LoginPage />} />
           <Route path="*" element={<Navigate to="/gases" replace />} />
         </Routes>
         <TabBar />
+        {busy && <div className="gas-loader" role="status">
+          <span className="spinner-border spinner-border-sm" aria-hidden="true" /> Загрузка…
+        </div>}
       </div>
     </BrowserRouter>
   )
