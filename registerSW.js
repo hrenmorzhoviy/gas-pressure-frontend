@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/gas-pressure-frontend/sw.js', { scope: '/gas-pressure-frontend/' })})}
