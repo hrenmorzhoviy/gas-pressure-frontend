@@ -8780,8 +8780,8 @@
                   "model": {
                     "$ref": "26483ce0c42a479dbb3175d753cb21e0"
                   },
-                  "fillColor": "#f1f5f9",
-                  "lineColor": "#304964",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#222222",
                   "font": "Arial;16;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -8806,7 +8806,7 @@
                     "$ref": "94c44efd78f84c62bc22b6b7603cca24"
                   },
                   "fillColor": "#ffffff",
-                  "lineColor": "#607992",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -8828,8 +8828,8 @@
                   "model": {
                     "$ref": "6e4f0765f907449d885f085767b0dad1"
                   },
-                  "fillColor": "#f1f5f9",
-                  "lineColor": "#304964",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#222222",
                   "font": "Arial;16;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -8854,7 +8854,7 @@
                     "$ref": "25e85eae4251434580592797a00973fc"
                   },
                   "fillColor": "#ffffff",
-                  "lineColor": "#607992",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -8876,8 +8876,8 @@
                   "model": {
                     "$ref": "056446a0efed41eba8967ec740b24f60"
                   },
-                  "fillColor": "#f7fafc",
-                  "lineColor": "#304964",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#222222",
                   "font": "Arial;16;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -8913,8 +8913,8 @@
                   "model": {
                     "$ref": "a95ec2cb519f49ba9387a435b154ca4e"
                   },
-                  "fillColor": "#e5f1fc",
-                  "lineColor": "#304964",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#222222",
                   "font": "Arial;16;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -8942,7 +8942,7 @@
                     "$ref": "79a6d41821b74595b4c0e06ab0531de0"
                   },
                   "fillColor": "#ffffff",
-                  "lineColor": "#607992",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -8964,8 +8964,8 @@
                   "model": {
                     "$ref": "49e18ff037ea4c028c6307292ab31e3a"
                   },
-                  "fillColor": "#e5f1fc",
-                  "lineColor": "#304964",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#222222",
                   "font": "Arial;16;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -8993,7 +8993,7 @@
                     "$ref": "de3b7d8a55c948ef8735889127281a90"
                   },
                   "fillColor": "#ffffff",
-                  "lineColor": "#607992",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -9015,8 +9015,8 @@
                   "model": {
                     "$ref": "5f0c20adcf5e4f61919cbbdc276e6fd9"
                   },
-                  "fillColor": "#eef4eb",
-                  "lineColor": "#304964",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#222222",
                   "font": "Arial;16;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -9044,7 +9044,7 @@
                     "$ref": "508adf9418c342be908d299ca847e693"
                   },
                   "fillColor": "#ffffff",
-                  "lineColor": "#607992",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -9066,8 +9066,8 @@
                   "model": {
                     "$ref": "b6e3776de9774d21ae359c7614cd303c"
                   },
-                  "fillColor": "#eef4eb",
-                  "lineColor": "#304964",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#222222",
                   "font": "Arial;16;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -9095,7 +9095,7 @@
                     "$ref": "749d9a249e2942d597e94a3a6b226f08"
                   },
                   "fillColor": "#ffffff",
-                  "lineColor": "#607992",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -9117,8 +9117,8 @@
                   "model": {
                     "$ref": "b338805ac47c4220b8df02228109035d"
                   },
-                  "fillColor": "#eef4eb",
-                  "lineColor": "#304964",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#222222",
                   "font": "Arial;16;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -9146,7 +9146,7 @@
                     "$ref": "9ddd433072304b2eb011de8dafb09be0"
                   },
                   "fillColor": "#ffffff",
-                  "lineColor": "#607992",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showNamespace": false,
                   "suppressAttributes": true,
@@ -9172,7 +9172,7 @@
                   },
                   "points": "383:126;707:126",
                   "lineStyle": 2,
-                  "lineColor": "#304964",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showName": false,
                   "showStereotype": false,
@@ -9196,7 +9196,7 @@
                   },
                   "points": "214:188;214:335",
                   "lineStyle": 2,
-                  "lineColor": "#304964",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showName": false,
                   "showStereotype": false,
@@ -9220,7 +9220,7 @@
                   },
                   "points": "373:398;653:398",
                   "lineStyle": 2,
-                  "lineColor": "#304964",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showName": false,
                   "showStereotype": false,
@@ -9244,7 +9244,7 @@
                   },
                   "points": "135:447;135:602",
                   "lineStyle": 2,
-                  "lineColor": "#304964",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showName": false,
                   "showStereotype": false,
@@ -9268,7 +9268,7 @@
                   },
                   "points": "690:447;690:495;306:495;306:602",
                   "lineStyle": 2,
-                  "lineColor": "#304964",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showName": false,
                   "showStereotype": false,
@@ -9292,7 +9292,7 @@
                   },
                   "points": "766:447;766:545;556:545;556:602",
                   "lineStyle": 2,
-                  "lineColor": "#304964",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showName": false,
                   "showStereotype": false,
@@ -9316,7 +9316,7 @@
                   },
                   "points": "920:447;920:602",
                   "lineStyle": 2,
-                  "lineColor": "#304964",
+                  "lineColor": "#222222",
                   "font": "Arial;14;0",
                   "showName": false,
                   "showStereotype": false,
@@ -9335,8 +9335,8 @@
                   "height": 23,
                   "text": "Лабораторная работа 7 · Развёртывание газового каталога",
                   "font": "Arial;14;1",
-                  "fontColor": "#233a54",
-                  "lineColor": "#233a54"
+                  "fontColor": "#222222",
+                  "lineColor": "#222222"
                 },
                 {
                   "_type": "UMLTextView",
@@ -9350,8 +9350,8 @@
                   "height": 23,
                   "text": "HTTPS :443 · статика и PWA",
                   "font": "Arial;14;0",
-                  "fontColor": "#233a54",
-                  "lineColor": "#233a54"
+                  "fontColor": "#222222",
+                  "lineColor": "#222222"
                 },
                 {
                   "_type": "UMLTextView",
@@ -9365,8 +9365,8 @@
                   "height": 23,
                   "text": "HTTPS :3000 · Wi-Fi",
                   "font": "Arial;14;0",
-                  "fontColor": "#233a54",
-                  "lineColor": "#233a54"
+                  "fontColor": "#222222",
+                  "lineColor": "#222222"
                 },
                 {
                   "_type": "UMLTextView",
@@ -9380,8 +9380,8 @@
                   "height": 23,
                   "text": "Windows → WSL 2 · переадресация",
                   "font": "Arial;14;0",
-                  "fontColor": "#233a54",
-                  "lineColor": "#233a54"
+                  "fontColor": "#222222",
+                  "lineColor": "#222222"
                 },
                 {
                   "_type": "UMLTextView",
@@ -9395,8 +9395,8 @@
                   "height": 23,
                   "text": "HTTP :8080 · REST /api",
                   "font": "Arial;14;0",
-                  "fontColor": "#233a54",
-                  "lineColor": "#233a54"
+                  "fontColor": "#222222",
+                  "lineColor": "#222222"
                 },
                 {
                   "_type": "UMLTextView",
@@ -9410,8 +9410,8 @@
                   "height": 23,
                   "text": "HTTP :9000",
                   "font": "Arial;14;0",
-                  "fontColor": "#233a54",
-                  "lineColor": "#233a54"
+                  "fontColor": "#222222",
+                  "lineColor": "#222222"
                 },
                 {
                   "_type": "UMLTextView",
@@ -9425,8 +9425,8 @@
                   "height": 23,
                   "text": "/gas-media",
                   "font": "Arial;14;0",
-                  "fontColor": "#233a54",
-                  "lineColor": "#233a54"
+                  "fontColor": "#222222",
+                  "lineColor": "#222222"
                 },
                 {
                   "_type": "UMLTextView",
@@ -9440,8 +9440,8 @@
                   "height": 23,
                   "text": "S3 API · HTTP :9000",
                   "font": "Arial;14;0",
-                  "fontColor": "#233a54",
-                  "lineColor": "#233a54"
+                  "fontColor": "#222222",
+                  "lineColor": "#222222"
                 },
                 {
                   "_type": "UMLTextView",
@@ -9455,8 +9455,8 @@
                   "height": 23,
                   "text": "PostgreSQL · TCP :5432",
                   "font": "Arial;14;0",
-                  "fontColor": "#233a54",
-                  "lineColor": "#233a54"
+                  "fontColor": "#222222",
+                  "lineColor": "#222222"
                 },
                 {
                   "_type": "UMLTextView",
@@ -9470,8 +9470,8 @@
                   "height": 23,
                   "text": "RESP · TCP :6379",
                   "font": "Arial;14;0",
-                  "fontColor": "#233a54",
-                  "lineColor": "#233a54"
+                  "fontColor": "#222222",
+                  "lineColor": "#222222"
                 }
               ]
             },
