@@ -33,7 +33,7 @@ export function LoginPage() {
   }
 
   if (user) return <Navigate to="/gases" replace />
-  return <main className="add-page">
+  return <main className="add-page login-page">
     <h1 className="page-title">Вход</h1>
     {error && <p className="form-message" role="alert">{error}</p>}
     <form onSubmit={login}>

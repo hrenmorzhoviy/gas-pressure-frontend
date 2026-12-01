@@ -1,7 +1,7 @@
 {
   "_type": "Project",
   "_id": "f660e82b3c304820961c18105d133c73",
-  "name": "Газовый каталог — ЛР2–4",
+  "name": "Газовый каталог · ЛР 2–7",
   "ownedElements": [
     {
       "_type": "UMLModel",
@@ -374,8 +374,8 @@
               ],
               "font": "Arial;14;0",
               "containerChangeable": true,
-              "left": 320,
-              "top": 59,
+              "left": 334,
+              "top": 48,
               "width": 222,
               "height": 72,
               "nameCompartment": {
@@ -566,10 +566,10 @@
               ],
               "font": "Arial;14;0",
               "containerChangeable": true,
-              "left": 72,
-              "top": 148,
+              "left": 85,
+              "top": 140,
               "width": 222,
-              "height": 76,
+              "height": 72,
               "nameCompartment": {
                 "$ref": "1b25338537634b5e8a487d9b1ca7cb0c"
               },
@@ -758,10 +758,10 @@
               ],
               "font": "Arial;14;0",
               "containerChangeable": true,
-              "left": 352,
-              "top": 160,
+              "left": 379,
+              "top": 140,
               "width": 222,
-              "height": 76,
+              "height": 72,
               "nameCompartment": {
                 "$ref": "1d3cb8cd6d1f4c78a325cff2ee7c6073"
               },
@@ -950,9 +950,9 @@
               ],
               "font": "Arial;14;0",
               "containerChangeable": true,
-              "left": 130,
-              "top": 250,
-              "width": 120,
+              "left": 120,
+              "top": 231,
+              "width": 140,
               "height": 54,
               "nameCompartment": {
                 "$ref": "76d2afe85d8f4bbc869b4a06cdb9ac7c"
@@ -1143,9 +1143,9 @@
               ],
               "font": "Arial;14;0",
               "containerChangeable": true,
-              "left": 380,
-              "top": 250,
-              "width": 155,
+              "left": 404,
+              "top": 231,
+              "width": 172,
               "height": 54,
               "nameCompartment": {
                 "$ref": "77ef958b964a47cca28292b0b036e741"
@@ -3202,7 +3202,7 @@
               "tail": {
                 "$ref": "0c35c5dfbd48487f9ef2e5d1529d6faa"
               },
-              "points": "151:120;151:232;183:232;183:250",
+              "points": "102:120;102:245;175:245",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "bc4431b7283c4fc9b51d91ae7430246f"
@@ -3303,7 +3303,7 @@
               "tail": {
                 "$ref": "177bae7f96fb4e7a8568a93340f301e7"
               },
-              "points": "542:94;590:94;590:232;203:232;203:250",
+              "points": "334:84;314:84;314:245;206:245",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "b2fe8e4caacb47fe9326a61d851e4502"
@@ -3404,7 +3404,7 @@
               "tail": {
                 "$ref": "9e7b3a3efc5f4bd5bf0fb857dc2ff5e5"
               },
-              "points": "183:220;183:250",
+              "points": "195:212;195:231",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "8922a59bdf6e4de8a06e869a0cd4b147"
@@ -3505,7 +3505,7 @@
               "tail": {
                 "$ref": "b989d5707b2840dab16291c7ad3318ac"
               },
-              "points": "463:231;463:250",
+              "points": "490:212;490:231",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "176d4d67995d4d689d3d26555fbda624"
@@ -3605,7 +3605,7 @@
                 "$ref": "d8ef9a3bf60c4fb3b2d64f5324b77f90"
               },
               "lineStyle": 2,
-              "points": "190:345;190:289",
+              "points": "190:345;190:266",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "78eb99c26c434fc4856147a85acade4a"
@@ -3703,7 +3703,7 @@
                 "$ref": "d55798fb43a7416ab2cd572c24f46e34"
               },
               "lineStyle": 2,
-              "points": "485:345;485:289",
+              "points": "490:345;490:266",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "c31d926cf31b4fbebea3fb2077a21eaa"
@@ -5289,7 +5289,7 @@
               "_id": "3501eed56efa493f8b1507e8be9ee85e",
               "text": "ВЕБ-СЕРВИС · REST API",
               "left": 40,
-              "top": 320,
+              "top": 307,
               "width": 570,
               "height": 24,
               "font": "Arial;14;1",
@@ -5339,7 +5339,7 @@
         {
           "_type": "UMLClass",
           "_id": "90be89eb8f824a99bdd552a7cb7a8d4b",
-          "name": "Плитка газов\n/gases",
+          "name": "Плитка газов",
           "attributes": [],
           "operations": [],
           "ownedElements": [
@@ -5359,12 +5359,13 @@
           ],
           "_parent": {
             "$ref": "7cd952f8d570449b973cda2fbb44df54"
-          }
+          },
+          "documentation": "Маршрут React /gases."
         },
         {
           "_type": "UMLClass",
           "_id": "a13124d065f442c38c3ada242f0ddde0",
-          "name": "Лента газов\n/feed/:id",
+          "name": "Лента газов",
           "attributes": [],
           "operations": [],
           "ownedElements": [
@@ -5384,12 +5385,13 @@
           ],
           "_parent": {
             "$ref": "7cd952f8d570449b973cda2fbb44df54"
-          }
+          },
+          "documentation": "Маршрут React /feed/:id."
         },
         {
           "_type": "UMLClass",
           "_id": "5052f083087d4cfb8db126f859c4826b",
-          "name": "Добавление газа\n/add",
+          "name": "Добавление газа",
           "attributes": [],
           "operations": [],
           "ownedElements": [
@@ -5409,12 +5411,13 @@
           ],
           "_parent": {
             "$ref": "7cd952f8d570449b973cda2fbb44df54"
-          }
+          },
+          "documentation": "Маршрут React /add."
         },
         {
           "_type": "UMLClass",
           "_id": "ac82db1ebb374c478f9e1ff1b7d1937d",
-          "name": "Вход\n/login",
+          "name": "Вход",
           "attributes": [],
           "operations": [],
           "ownedElements": [
@@ -5434,7 +5437,8 @@
           ],
           "_parent": {
             "$ref": "7cd952f8d570449b973cda2fbb44df54"
-          }
+          },
+          "documentation": "Маршрут React /login."
         },
         {
           "_type": "UMLInterface",
@@ -6011,7 +6015,7 @@
                   "target": {
                     "$ref": "8a21ec77bd124996aea97797615e3010"
                   },
-                  "arguments": "id, username, gas_session",
+                  "arguments": "id, username, expires_in; Set-Cookie",
                   "messageSort": "reply",
                   "_parent": {
                     "$ref": "e9a8c7f11ae0484e9322f1571b7767eb"
@@ -6046,7 +6050,7 @@
                   "target": {
                     "$ref": "8a21ec77bd124996aea97797615e3010"
                   },
-                  "arguments": "gases[], is_creator",
+                  "arguments": "gases[]",
                   "messageSort": "reply",
                   "_parent": {
                     "$ref": "e9a8c7f11ae0484e9322f1571b7767eb"
@@ -6288,7 +6292,7 @@
                           "font": "Arial;14;0",
                           "left": 35,
                           "top": 10,
-                          "width": 900,
+                          "width": 870,
                           "height": 20,
                           "text": "Публикация и просмотр газа"
                         },
@@ -6309,8 +6313,8 @@
                       "font": "Arial;14;0",
                       "left": 0,
                       "top": 0,
-                      "width": 990,
-                      "height": 703,
+                      "width": 920,
+                      "height": 620,
                       "nameLabel": {
                         "$ref": "9cf4fe5dd3974f258ed8ea0596d70aff"
                       },
@@ -6401,7 +6405,7 @@
                             }
                           ],
                           "font": "Arial;14;0",
-                          "left": -14.0,
+                          "left": -10.0,
                           "top": 43,
                           "width": 260,
                           "height": 76,
@@ -6429,17 +6433,17 @@
                             "$ref": "8a21ec77bd124996aea97797615e3010"
                           },
                           "font": "Arial;14;0",
-                          "left": 116,
+                          "left": 120,
                           "top": 119,
                           "width": 1,
-                          "height": 575
+                          "height": 425
                         }
                       ],
                       "font": "Arial;14;0",
-                      "left": 24,
+                      "left": 28,
                       "top": 43,
                       "width": 184,
-                      "height": 635,
+                      "height": 495,
                       "nameCompartment": {
                         "$ref": "1d055451188745e798d4fe74ace7a5a8"
                       },
@@ -6531,7 +6535,7 @@
                             }
                           ],
                           "font": "Arial;14;0",
-                          "left": 348.0,
+                          "left": 293.0,
                           "top": 43,
                           "width": 260,
                           "height": 76,
@@ -6559,17 +6563,17 @@
                             "$ref": "a94bb7ea426f415ea6c131f0b20bc7ad"
                           },
                           "font": "Arial;14;0",
-                          "left": 478,
+                          "left": 423,
                           "top": 119,
                           "width": 1,
-                          "height": 575
+                          "height": 425
                         }
                       ],
                       "font": "Arial;14;0",
-                      "left": 386,
+                      "left": 331,
                       "top": 43,
                       "width": 184,
-                      "height": 635,
+                      "height": 495,
                       "nameCompartment": {
                         "$ref": "852e94780d1f47ba98e62e0620d3b224"
                       },
@@ -6661,7 +6665,7 @@
                             }
                           ],
                           "font": "Arial;14;0",
-                          "left": 730.0,
+                          "left": 670.0,
                           "top": 43,
                           "width": 260,
                           "height": 76,
@@ -6689,17 +6693,17 @@
                             "$ref": "a0f63eeb2cfc47d0a1ecc8602d33acc2"
                           },
                           "font": "Arial;14;0",
-                          "left": 860,
+                          "left": 800,
                           "top": 119,
                           "width": 1,
-                          "height": 575
+                          "height": 425
                         }
                       ],
                       "font": "Arial;14;0",
-                      "left": 768,
+                      "left": 708,
                       "top": 43,
                       "width": 184,
-                      "height": 635,
+                      "height": 495,
                       "nameCompartment": {
                         "$ref": "97e83311acef46be82fb3f1e448cf40b"
                       },
@@ -6814,7 +6818,7 @@
                       "tail": {
                         "$ref": "30a6ee3afd9c4830b1f1caec824c2c5f"
                       },
-                      "points": "116:126;478:126",
+                      "points": "120:115;423:115",
                       "nameLabel": {
                         "$ref": "f6540a3fe83b493cbfcb2e0298e0c494"
                       },
@@ -6940,7 +6944,7 @@
                       "tail": {
                         "$ref": "b3a753eba7e341669d609b4e05b60860"
                       },
-                      "points": "478:156;116:156",
+                      "points": "423:138;120:138",
                       "nameLabel": {
                         "$ref": "284ecd2b93f84655895da28718ce3966"
                       },
@@ -7066,7 +7070,7 @@
                       "tail": {
                         "$ref": "30a6ee3afd9c4830b1f1caec824c2c5f"
                       },
-                      "points": "116:195;860:195",
+                      "points": "120:169;800:169",
                       "nameLabel": {
                         "$ref": "0adc129964b94c78abf9bc096236d494"
                       },
@@ -7192,7 +7196,7 @@
                       "tail": {
                         "$ref": "96a682213813430db6b62c9d9ca90f9c"
                       },
-                      "points": "860:225;116:225",
+                      "points": "800:192;120:192",
                       "nameLabel": {
                         "$ref": "aede0bcfc1fa45f6814233783bbafc8a"
                       },
@@ -7318,7 +7322,7 @@
                       "tail": {
                         "$ref": "30a6ee3afd9c4830b1f1caec824c2c5f"
                       },
-                      "points": "116:264;860:264",
+                      "points": "120:223;800:223",
                       "nameLabel": {
                         "$ref": "1f5df8b5082d470ea599f97f4385dc11"
                       },
@@ -7444,7 +7448,7 @@
                       "tail": {
                         "$ref": "96a682213813430db6b62c9d9ca90f9c"
                       },
-                      "points": "860:294;116:294",
+                      "points": "800:246;120:246",
                       "nameLabel": {
                         "$ref": "11972ebf139d4c8885d6bd1b319683c9"
                       },
@@ -7570,7 +7574,7 @@
                       "tail": {
                         "$ref": "30a6ee3afd9c4830b1f1caec824c2c5f"
                       },
-                      "points": "116:333;860:333",
+                      "points": "120:276;800:276",
                       "nameLabel": {
                         "$ref": "5bc460fdfa244d82afb094dab832236a"
                       },
@@ -7696,7 +7700,7 @@
                       "tail": {
                         "$ref": "96a682213813430db6b62c9d9ca90f9c"
                       },
-                      "points": "860:363;116:363",
+                      "points": "800:300;120:300",
                       "nameLabel": {
                         "$ref": "607bd3ad2b5a41b4864c065d0abcbcc4"
                       },
@@ -7822,7 +7826,7 @@
                       "tail": {
                         "$ref": "30a6ee3afd9c4830b1f1caec824c2c5f"
                       },
-                      "points": "116:402;860:402",
+                      "points": "120:330;800:330",
                       "nameLabel": {
                         "$ref": "7bf6b48933b3455eb1eb9d025f4d1809"
                       },
@@ -7948,7 +7952,7 @@
                       "tail": {
                         "$ref": "96a682213813430db6b62c9d9ca90f9c"
                       },
-                      "points": "860:432;116:432",
+                      "points": "800:354;120:354",
                       "nameLabel": {
                         "$ref": "c3c28e12a8c54a6d95b8e68ce57191dc"
                       },
@@ -8074,7 +8078,7 @@
                       "tail": {
                         "$ref": "30a6ee3afd9c4830b1f1caec824c2c5f"
                       },
-                      "points": "116:471;860:471",
+                      "points": "120:384;800:384",
                       "nameLabel": {
                         "$ref": "d3cd5f91ccf3419ca98c7a0cea126f02"
                       },
@@ -8200,7 +8204,7 @@
                       "tail": {
                         "$ref": "96a682213813430db6b62c9d9ca90f9c"
                       },
-                      "points": "860:501;116:501",
+                      "points": "800:408;120:408",
                       "nameLabel": {
                         "$ref": "f01d3e6c6bb64b769f8b1ad09bde84b9"
                       },
@@ -8326,7 +8330,7 @@
                       "tail": {
                         "$ref": "30a6ee3afd9c4830b1f1caec824c2c5f"
                       },
-                      "points": "116:540;860:540",
+                      "points": "120:438;800:438",
                       "nameLabel": {
                         "$ref": "327a267b322c42989f9f45a3a7368fa2"
                       },
@@ -8452,7 +8456,7 @@
                       "tail": {
                         "$ref": "96a682213813430db6b62c9d9ca90f9c"
                       },
-                      "points": "860:570;116:570",
+                      "points": "800:461;120:461",
                       "nameLabel": {
                         "$ref": "0e6f6070a96d4cd295e1eb04a822f512"
                       },
@@ -8578,7 +8582,7 @@
                       "tail": {
                         "$ref": "30a6ee3afd9c4830b1f1caec824c2c5f"
                       },
-                      "points": "116:609;860:609",
+                      "points": "120:492;800:492",
                       "nameLabel": {
                         "$ref": "d6b21c0732c1491d9154d3bf6a25d251"
                       },
@@ -8704,7 +8708,7 @@
                       "tail": {
                         "$ref": "96a682213813430db6b62c9d9ca90f9c"
                       },
-                      "points": "860:639;116:639",
+                      "points": "800:515;120:515",
                       "nameLabel": {
                         "$ref": "8a2fee569aa94f079c1d4e76890a67a7"
                       },
@@ -8746,6 +8750,1100 @@
           "_parent": {
             "$ref": "7cd952f8d570449b973cda2fbb44df54"
           }
+        },
+        {
+          "_type": "UMLModel",
+          "_id": "5d593ad381e64c29a7d34078d2ad543a",
+          "_parent": {
+            "$ref": "7cd952f8d570449b973cda2fbb44df54"
+          },
+          "name": "ЛР‑7 Развёртывание",
+          "ownedElements": [
+            {
+              "_type": "UMLDeploymentDiagram",
+              "_id": "2ca3463938e349c5b14ad1527a5fe9ad",
+              "_parent": {
+                "$ref": "5d593ad381e64c29a7d34078d2ad543a"
+              },
+              "name": "05 — Развёртывание газового каталога",
+              "ownedViews": [
+                {
+                  "_type": "UMLNodeView",
+                  "_id": "48b93e9d133e4eaa981cce74626f7b04",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 62,
+                  "top": 60,
+                  "width": 321,
+                  "height": 128,
+                  "model": {
+                    "$ref": "26483ce0c42a479dbb3175d753cb21e0"
+                  },
+                  "fillColor": "#f1f5f9",
+                  "lineColor": "#304964",
+                  "font": "Arial;16;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containedViews": [
+                    {
+                      "$ref": "3c331cdaaa41415c817b79c6d7abf577"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLComponentView",
+                  "_id": "3c331cdaaa41415c817b79c6d7abf577",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 84,
+                  "top": 106,
+                  "width": 273,
+                  "height": 52,
+                  "model": {
+                    "$ref": "94c44efd78f84c62bc22b6b7603cca24"
+                  },
+                  "fillColor": "#ffffff",
+                  "lineColor": "#607992",
+                  "font": "Arial;14;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containerView": {
+                    "$ref": "48b93e9d133e4eaa981cce74626f7b04"
+                  }
+                },
+                {
+                  "_type": "UMLNodeView",
+                  "_id": "1329b8506b194da1b9638b04d8eb2d18",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 707,
+                  "top": 60,
+                  "width": 315,
+                  "height": 128,
+                  "model": {
+                    "$ref": "6e4f0765f907449d885f085767b0dad1"
+                  },
+                  "fillColor": "#f1f5f9",
+                  "lineColor": "#304964",
+                  "font": "Arial;16;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containedViews": [
+                    {
+                      "$ref": "9905c7bfaa59495d8b20a430588eec95"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLArtifactView",
+                  "_id": "9905c7bfaa59495d8b20a430588eec95",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 730,
+                  "top": 106,
+                  "width": 273,
+                  "height": 52,
+                  "model": {
+                    "$ref": "25e85eae4251434580592797a00973fc"
+                  },
+                  "fillColor": "#ffffff",
+                  "lineColor": "#607992",
+                  "font": "Arial;14;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containerView": {
+                    "$ref": "1329b8506b194da1b9638b04d8eb2d18"
+                  }
+                },
+                {
+                  "_type": "UMLNodeView",
+                  "_id": "6de51007f1d14b979c0ff783c7a8c814",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 40,
+                  "top": 267,
+                  "width": 1000,
+                  "height": 459,
+                  "model": {
+                    "$ref": "056446a0efed41eba8967ec740b24f60"
+                  },
+                  "fillColor": "#f7fafc",
+                  "lineColor": "#304964",
+                  "font": "Arial;16;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containedViews": [
+                    {
+                      "$ref": "ec698d92c99b4218a41320403d89585d"
+                    },
+                    {
+                      "$ref": "e95ef985d6c1433b86d2b312a1ad0214"
+                    },
+                    {
+                      "$ref": "4c1b8e1f52fe414cb5c6bdaad6f75c59"
+                    },
+                    {
+                      "$ref": "d461e173105849949a4c36475922c100"
+                    },
+                    {
+                      "$ref": "41bdb8d181a746848546a5b43e375ffd"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLNodeView",
+                  "_id": "ec698d92c99b4218a41320403d89585d",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 74,
+                  "top": 335,
+                  "width": 299,
+                  "height": 112,
+                  "model": {
+                    "$ref": "a95ec2cb519f49ba9387a435b154ca4e"
+                  },
+                  "fillColor": "#e5f1fc",
+                  "lineColor": "#304964",
+                  "font": "Arial;16;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containerView": {
+                    "$ref": "6de51007f1d14b979c0ff783c7a8c814"
+                  },
+                  "containedViews": [
+                    {
+                      "$ref": "b08d811c5deb4b7aad5b93aee58514a3"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLComponentView",
+                  "_id": "b08d811c5deb4b7aad5b93aee58514a3",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 96,
+                  "top": 375,
+                  "width": 249,
+                  "height": 47,
+                  "model": {
+                    "$ref": "79a6d41821b74595b4c0e06ab0531de0"
+                  },
+                  "fillColor": "#ffffff",
+                  "lineColor": "#607992",
+                  "font": "Arial;14;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containerView": {
+                    "$ref": "ec698d92c99b4218a41320403d89585d"
+                  }
+                },
+                {
+                  "_type": "UMLNodeView",
+                  "_id": "e95ef985d6c1433b86d2b312a1ad0214",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 653,
+                  "top": 335,
+                  "width": 344,
+                  "height": 112,
+                  "model": {
+                    "$ref": "49e18ff037ea4c028c6307292ab31e3a"
+                  },
+                  "fillColor": "#e5f1fc",
+                  "lineColor": "#304964",
+                  "font": "Arial;16;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containerView": {
+                    "$ref": "6de51007f1d14b979c0ff783c7a8c814"
+                  },
+                  "containedViews": [
+                    {
+                      "$ref": "863a14ddd1a243149cc4c3606428f3d1"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLComponentView",
+                  "_id": "863a14ddd1a243149cc4c3606428f3d1",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 677,
+                  "top": 375,
+                  "width": 291,
+                  "height": 47,
+                  "model": {
+                    "$ref": "de3b7d8a55c948ef8735889127281a90"
+                  },
+                  "fillColor": "#ffffff",
+                  "lineColor": "#607992",
+                  "font": "Arial;14;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containerView": {
+                    "$ref": "e95ef985d6c1433b86d2b312a1ad0214"
+                  }
+                },
+                {
+                  "_type": "UMLNodeView",
+                  "_id": "4c1b8e1f52fe414cb5c6bdaad6f75c59",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 74,
+                  "top": 602,
+                  "width": 299,
+                  "height": 95,
+                  "model": {
+                    "$ref": "5f0c20adcf5e4f61919cbbdc276e6fd9"
+                  },
+                  "fillColor": "#eef4eb",
+                  "lineColor": "#304964",
+                  "font": "Arial;16;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containerView": {
+                    "$ref": "6de51007f1d14b979c0ff783c7a8c814"
+                  },
+                  "containedViews": [
+                    {
+                      "$ref": "251daf67f8ce4212bf86c0f376155868"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLArtifactView",
+                  "_id": "251daf67f8ce4212bf86c0f376155868",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 94,
+                  "top": 640,
+                  "width": 253,
+                  "height": 37,
+                  "model": {
+                    "$ref": "508adf9418c342be908d299ca847e693"
+                  },
+                  "fillColor": "#ffffff",
+                  "lineColor": "#607992",
+                  "font": "Arial;14;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containerView": {
+                    "$ref": "4c1b8e1f52fe414cb5c6bdaad6f75c59"
+                  }
+                },
+                {
+                  "_type": "UMLNodeView",
+                  "_id": "d461e173105849949a4c36475922c100",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 419,
+                  "top": 602,
+                  "width": 269,
+                  "height": 95,
+                  "model": {
+                    "$ref": "b6e3776de9774d21ae359c7614cd303c"
+                  },
+                  "fillColor": "#eef4eb",
+                  "lineColor": "#304964",
+                  "font": "Arial;16;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containerView": {
+                    "$ref": "6de51007f1d14b979c0ff783c7a8c814"
+                  },
+                  "containedViews": [
+                    {
+                      "$ref": "540dbe45bdf642e890d93cd6b356956d"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLArtifactView",
+                  "_id": "540dbe45bdf642e890d93cd6b356956d",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 439,
+                  "top": 640,
+                  "width": 225,
+                  "height": 37,
+                  "model": {
+                    "$ref": "749d9a249e2942d597e94a3a6b226f08"
+                  },
+                  "fillColor": "#ffffff",
+                  "lineColor": "#607992",
+                  "font": "Arial;14;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containerView": {
+                    "$ref": "d461e173105849949a4c36475922c100"
+                  }
+                },
+                {
+                  "_type": "UMLNodeView",
+                  "_id": "41bdb8d181a746848546a5b43e375ffd",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 727,
+                  "top": 602,
+                  "width": 270,
+                  "height": 95,
+                  "model": {
+                    "$ref": "b338805ac47c4220b8df02228109035d"
+                  },
+                  "fillColor": "#eef4eb",
+                  "lineColor": "#304964",
+                  "font": "Arial;16;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containerView": {
+                    "$ref": "6de51007f1d14b979c0ff783c7a8c814"
+                  },
+                  "containedViews": [
+                    {
+                      "$ref": "45e009fc132643928a9fb44be6e38645"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLArtifactView",
+                  "_id": "45e009fc132643928a9fb44be6e38645",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 749,
+                  "top": 640,
+                  "width": 224,
+                  "height": 37,
+                  "model": {
+                    "$ref": "9ddd433072304b2eb011de8dafb09be0"
+                  },
+                  "fillColor": "#ffffff",
+                  "lineColor": "#607992",
+                  "font": "Arial;14;0",
+                  "showNamespace": false,
+                  "suppressAttributes": true,
+                  "suppressOperations": true,
+                  "containerView": {
+                    "$ref": "41bdb8d181a746848546a5b43e375ffd"
+                  }
+                },
+                {
+                  "_type": "UMLCommunicationPathView",
+                  "_id": "1eedf14d717c49c584ac78efb745ee31",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "model": {
+                    "$ref": "2d518d5daac749239da45886e2095333"
+                  },
+                  "tail": {
+                    "$ref": "48b93e9d133e4eaa981cce74626f7b04"
+                  },
+                  "head": {
+                    "$ref": "1329b8506b194da1b9638b04d8eb2d18"
+                  },
+                  "points": "383:126;707:126",
+                  "lineStyle": 2,
+                  "lineColor": "#304964",
+                  "font": "Arial;14;0",
+                  "showName": false,
+                  "showStereotype": false,
+                  "showProperty": false,
+                  "showMultiplicity": false
+                },
+                {
+                  "_type": "UMLCommunicationPathView",
+                  "_id": "7ca505aaea3843d1b1d81a6f1477dc4c",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "model": {
+                    "$ref": "59581c4c975c487facda59680faab02b"
+                  },
+                  "tail": {
+                    "$ref": "48b93e9d133e4eaa981cce74626f7b04"
+                  },
+                  "head": {
+                    "$ref": "ec698d92c99b4218a41320403d89585d"
+                  },
+                  "points": "214:188;214:335",
+                  "lineStyle": 2,
+                  "lineColor": "#304964",
+                  "font": "Arial;14;0",
+                  "showName": false,
+                  "showStereotype": false,
+                  "showProperty": false,
+                  "showMultiplicity": false
+                },
+                {
+                  "_type": "UMLCommunicationPathView",
+                  "_id": "e13d3d2a7966433296079cb976934cda",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "model": {
+                    "$ref": "6d0bf11dfb8c42a8bdb55ea9c6a33658"
+                  },
+                  "tail": {
+                    "$ref": "ec698d92c99b4218a41320403d89585d"
+                  },
+                  "head": {
+                    "$ref": "e95ef985d6c1433b86d2b312a1ad0214"
+                  },
+                  "points": "373:398;653:398",
+                  "lineStyle": 2,
+                  "lineColor": "#304964",
+                  "font": "Arial;14;0",
+                  "showName": false,
+                  "showStereotype": false,
+                  "showProperty": false,
+                  "showMultiplicity": false
+                },
+                {
+                  "_type": "UMLCommunicationPathView",
+                  "_id": "c3ab31d22de140b2b99e164683e01dba",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "model": {
+                    "$ref": "09b35351bd4f48a4b74231588ad742aa"
+                  },
+                  "tail": {
+                    "$ref": "ec698d92c99b4218a41320403d89585d"
+                  },
+                  "head": {
+                    "$ref": "4c1b8e1f52fe414cb5c6bdaad6f75c59"
+                  },
+                  "points": "135:447;135:602",
+                  "lineStyle": 2,
+                  "lineColor": "#304964",
+                  "font": "Arial;14;0",
+                  "showName": false,
+                  "showStereotype": false,
+                  "showProperty": false,
+                  "showMultiplicity": false
+                },
+                {
+                  "_type": "UMLCommunicationPathView",
+                  "_id": "1a3b3cea6239465796d1661be7cab14d",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "model": {
+                    "$ref": "c1ce1f7ba34f4df4b0e6e3c884efc95c"
+                  },
+                  "tail": {
+                    "$ref": "e95ef985d6c1433b86d2b312a1ad0214"
+                  },
+                  "head": {
+                    "$ref": "4c1b8e1f52fe414cb5c6bdaad6f75c59"
+                  },
+                  "points": "690:447;690:495;306:495;306:602",
+                  "lineStyle": 2,
+                  "lineColor": "#304964",
+                  "font": "Arial;14;0",
+                  "showName": false,
+                  "showStereotype": false,
+                  "showProperty": false,
+                  "showMultiplicity": false
+                },
+                {
+                  "_type": "UMLCommunicationPathView",
+                  "_id": "8aa374893fe44e06ab8ac9cf14984f1e",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "model": {
+                    "$ref": "c2f282683f724aada83bc3fdd18e0cdc"
+                  },
+                  "tail": {
+                    "$ref": "e95ef985d6c1433b86d2b312a1ad0214"
+                  },
+                  "head": {
+                    "$ref": "d461e173105849949a4c36475922c100"
+                  },
+                  "points": "766:447;766:545;556:545;556:602",
+                  "lineStyle": 2,
+                  "lineColor": "#304964",
+                  "font": "Arial;14;0",
+                  "showName": false,
+                  "showStereotype": false,
+                  "showProperty": false,
+                  "showMultiplicity": false
+                },
+                {
+                  "_type": "UMLCommunicationPathView",
+                  "_id": "68c784ba09394371979e4a7daa4ff71b",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "model": {
+                    "$ref": "891b7d22a263474689610a28e22c3616"
+                  },
+                  "tail": {
+                    "$ref": "e95ef985d6c1433b86d2b312a1ad0214"
+                  },
+                  "head": {
+                    "$ref": "41bdb8d181a746848546a5b43e375ffd"
+                  },
+                  "points": "920:447;920:602",
+                  "lineStyle": 2,
+                  "lineColor": "#304964",
+                  "font": "Arial;14;0",
+                  "showName": false,
+                  "showStereotype": false,
+                  "showProperty": false,
+                  "showMultiplicity": false
+                },
+                {
+                  "_type": "UMLTextView",
+                  "_id": "44b4b70fdfbc43d09d7fb623d262c069",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 40,
+                  "top": 18,
+                  "width": 660,
+                  "height": 23,
+                  "text": "Лабораторная работа 7 · Развёртывание газового каталога",
+                  "font": "Arial;14;1",
+                  "fontColor": "#233a54",
+                  "lineColor": "#233a54"
+                },
+                {
+                  "_type": "UMLTextView",
+                  "_id": "e159d18ea1f540c0a6f03682fdbb4341",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 431,
+                  "top": 96,
+                  "width": 259,
+                  "height": 23,
+                  "text": "HTTPS :443 · статика и PWA",
+                  "font": "Arial;14;0",
+                  "fontColor": "#233a54",
+                  "lineColor": "#233a54"
+                },
+                {
+                  "_type": "UMLTextView",
+                  "_id": "db36bfab202f40139ecd2352ec271c0b",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 234,
+                  "top": 205,
+                  "width": 235,
+                  "height": 23,
+                  "text": "HTTPS :3000 · Wi-Fi",
+                  "font": "Arial;14;0",
+                  "fontColor": "#233a54",
+                  "lineColor": "#233a54"
+                },
+                {
+                  "_type": "UMLTextView",
+                  "_id": "19cafefba81240c7bfd516e6d39d21a4",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 234,
+                  "top": 228,
+                  "width": 312,
+                  "height": 23,
+                  "text": "Windows → WSL 2 · переадресация",
+                  "font": "Arial;14;0",
+                  "fontColor": "#233a54",
+                  "lineColor": "#233a54"
+                },
+                {
+                  "_type": "UMLTextView",
+                  "_id": "6b078236e17649c0906559515b866ff4",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 409,
+                  "top": 367,
+                  "width": 240,
+                  "height": 23,
+                  "text": "HTTP :8080 · REST /api",
+                  "font": "Arial;14;0",
+                  "fontColor": "#233a54",
+                  "lineColor": "#233a54"
+                },
+                {
+                  "_type": "UMLTextView",
+                  "_id": "f08be80000304422932dee9746a5b694",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 151,
+                  "top": 522,
+                  "width": 123,
+                  "height": 23,
+                  "text": "HTTP :9000",
+                  "font": "Arial;14;0",
+                  "fontColor": "#233a54",
+                  "lineColor": "#233a54"
+                },
+                {
+                  "_type": "UMLTextView",
+                  "_id": "1c1d9ed416e04889a3486876a1b52c0a",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 151,
+                  "top": 547,
+                  "width": 134,
+                  "height": 23,
+                  "text": "/gas-media",
+                  "font": "Arial;14;0",
+                  "fontColor": "#233a54",
+                  "lineColor": "#233a54"
+                },
+                {
+                  "_type": "UMLTextView",
+                  "_id": "8851205a04924d5eb3306642e7c20c25",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 417,
+                  "top": 463,
+                  "width": 213,
+                  "height": 23,
+                  "text": "S3 API · HTTP :9000",
+                  "font": "Arial;14;0",
+                  "fontColor": "#233a54",
+                  "lineColor": "#233a54"
+                },
+                {
+                  "_type": "UMLTextView",
+                  "_id": "4e0ec8fae43a46ca9c51ba45d074fcd6",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 564,
+                  "top": 552,
+                  "width": 205,
+                  "height": 23,
+                  "text": "PostgreSQL · TCP :5432",
+                  "font": "Arial;14;0",
+                  "fontColor": "#233a54",
+                  "lineColor": "#233a54"
+                },
+                {
+                  "_type": "UMLTextView",
+                  "_id": "c4e4f5f613fa46059f61d5c664445d1d",
+                  "_parent": {
+                    "$ref": "2ca3463938e349c5b14ad1527a5fe9ad"
+                  },
+                  "left": 773,
+                  "top": 517,
+                  "width": 146,
+                  "height": 23,
+                  "text": "RESP · TCP :6379",
+                  "font": "Arial;14;0",
+                  "fontColor": "#233a54",
+                  "lineColor": "#233a54"
+                }
+              ]
+            },
+            {
+              "_type": "UMLNode",
+              "_id": "26483ce0c42a479dbb3175d753cb21e0",
+              "_parent": {
+                "$ref": "5d593ad381e64c29a7d34078d2ad543a"
+              },
+              "name": "Телефон сотрудника · iPhone",
+              "documentation": "Safari открывает живой каталог. Установленная PWA использует статическую сборку GitHub Pages.",
+              "ownedElements": [
+                {
+                  "_type": "UMLComponent",
+                  "_id": "94c44efd78f84c62bc22b6b7603cca24",
+                  "_parent": {
+                    "$ref": "26483ce0c42a479dbb3175d753cb21e0"
+                  },
+                  "name": "Safari · React SPA / PWA",
+                  "documentation": "Четыре страницы каталога, фильтр и состояние Redux Toolkit. Service Worker доступен в режиме Pages."
+                }
+              ]
+            },
+            {
+              "_type": "UMLNode",
+              "_id": "6e4f0765f907449d885f085767b0dad1",
+              "_parent": {
+                "$ref": "5d593ad381e64c29a7d34078d2ad543a"
+              },
+              "name": "GitHub Pages",
+              "documentation": "Статический веб-сервер для ветки gh-pages. Публичный режим использует встроенные mock-данные.",
+              "ownedElements": [
+                {
+                  "_type": "UMLArtifact",
+                  "_id": "25e85eae4251434580592797a00973fc",
+                  "_parent": {
+                    "$ref": "6e4f0765f907449d885f085767b0dad1"
+                  },
+                  "name": "Сборка React · mock · Service Worker",
+                  "documentation": ""
+                }
+              ]
+            },
+            {
+              "_type": "UMLNode",
+              "_id": "056446a0efed41eba8967ec740b24f60",
+              "_parent": {
+                "$ref": "5d593ad381e64c29a7d34078d2ad543a"
+              },
+              "name": "Ноутбук · Windows / Ubuntu WSL 2",
+              "documentation": "HTTPS с телефона проходит по Wi‑Fi и переадресуется с Windows на Vite в WSL 2. Docker публикует порты хранилищ на loopback.",
+              "ownedElements": [
+                {
+                  "_type": "UMLNode",
+                  "_id": "a95ec2cb519f49ba9387a435b154ca4e",
+                  "_parent": {
+                    "$ref": "056446a0efed41eba8967ec740b24f60"
+                  },
+                  "name": "Node.js · Vite",
+                  "documentation": "HTTPS-терминация на порту 3000. Статические ресурсы фронтенда и два маршрута обратного прокси.",
+                  "ownedElements": [
+                    {
+                      "_type": "UMLComponent",
+                      "_id": "79a6d41821b74595b4c0e06ab0531de0",
+                      "_parent": {
+                        "$ref": "a95ec2cb519f49ba9387a435b154ca4e"
+                      },
+                      "name": "React SPA · обратный прокси",
+                      "documentation": ""
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLNode",
+                  "_id": "49e18ff037ea4c028c6307292ab31e3a",
+                  "_parent": {
+                    "$ref": "056446a0efed41eba8967ec740b24f60"
+                  },
+                  "name": "Python · Uvicorn",
+                  "documentation": "FastAPI на 127.0.0.1:8080. Аутентификация, каталог, лента, публикация, атрибуты и лайки.",
+                  "ownedElements": [
+                    {
+                      "_type": "UMLComponent",
+                      "_id": "de3b7d8a55c948ef8735889127281a90",
+                      "_parent": {
+                        "$ref": "49e18ff037ea4c028c6307292ab31e3a"
+                      },
+                      "name": "FastAPI · REST /api/gases и /api/users",
+                      "documentation": ""
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLNode",
+                  "_id": "5f0c20adcf5e4f61919cbbdc276e6fd9",
+                  "_parent": {
+                    "$ref": "056446a0efed41eba8967ec740b24f60"
+                  },
+                  "name": "Docker · Silo (MinIO)",
+                  "documentation": "",
+                  "ownedElements": [
+                    {
+                      "_type": "UMLArtifact",
+                      "_id": "508adf9418c342be908d299ca847e693",
+                      "_parent": {
+                        "$ref": "5f0c20adcf5e4f61919cbbdc276e6fd9"
+                      },
+                      "name": "S3 · изображения JPEG и видео MP4",
+                      "documentation": ""
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLNode",
+                  "_id": "b6e3776de9774d21ae359c7614cd303c",
+                  "_parent": {
+                    "$ref": "056446a0efed41eba8967ec740b24f60"
+                  },
+                  "name": "Docker · PostgreSQL",
+                  "documentation": "",
+                  "ownedElements": [
+                    {
+                      "_type": "UMLArtifact",
+                      "_id": "749d9a249e2942d597e94a3a6b226f08",
+                      "_parent": {
+                        "$ref": "b6e3776de9774d21ae359c7614cd303c"
+                      },
+                      "name": "Таблицы каталога",
+                      "documentation": "Таблицы gases, users, likes, gas_attributes и gas_attribute_values."
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLNode",
+                  "_id": "b338805ac47c4220b8df02228109035d",
+                  "_parent": {
+                    "$ref": "056446a0efed41eba8967ec740b24f60"
+                  },
+                  "name": "Docker · Redis",
+                  "documentation": "",
+                  "ownedElements": [
+                    {
+                      "_type": "UMLArtifact",
+                      "_id": "9ddd433072304b2eb011de8dafb09be0",
+                      "_parent": {
+                        "$ref": "b338805ac47c4220b8df02228109035d"
+                      },
+                      "name": "Серверные сессии",
+                      "documentation": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "UMLCommunicationPath",
+              "_id": "2d518d5daac749239da45886e2095333",
+              "_parent": {
+                "$ref": "5d593ad381e64c29a7d34078d2ad543a"
+              },
+              "name": "",
+              "documentation": "HTTPS 443: статическая сборка",
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "ff21a55828a047d4b1403f16e8535130",
+                "_parent": {
+                  "$ref": "2d518d5daac749239da45886e2095333"
+                },
+                "reference": {
+                  "$ref": "26483ce0c42a479dbb3175d753cb21e0"
+                },
+                "navigable": "unspecified"
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "daac1c04e6534baf993f21015e977df1",
+                "_parent": {
+                  "$ref": "2d518d5daac749239da45886e2095333"
+                },
+                "reference": {
+                  "$ref": "6e4f0765f907449d885f085767b0dad1"
+                },
+                "navigable": "unspecified"
+              }
+            },
+            {
+              "_type": "UMLCommunicationPath",
+              "_id": "59581c4c975c487facda59680faab02b",
+              "_parent": {
+                "$ref": "5d593ad381e64c29a7d34078d2ad543a"
+              },
+              "name": "",
+              "documentation": "HTTPS 3000: каталог и прокси",
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "11d009b14e4f4fd38388d83f778350ae",
+                "_parent": {
+                  "$ref": "59581c4c975c487facda59680faab02b"
+                },
+                "reference": {
+                  "$ref": "26483ce0c42a479dbb3175d753cb21e0"
+                },
+                "navigable": "unspecified"
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "40e7e340c83749d6b1641efddec2f791",
+                "_parent": {
+                  "$ref": "59581c4c975c487facda59680faab02b"
+                },
+                "reference": {
+                  "$ref": "a95ec2cb519f49ba9387a435b154ca4e"
+                },
+                "navigable": "unspecified"
+              }
+            },
+            {
+              "_type": "UMLCommunicationPath",
+              "_id": "6d0bf11dfb8c42a8bdb55ea9c6a33658",
+              "_parent": {
+                "$ref": "5d593ad381e64c29a7d34078d2ad543a"
+              },
+              "name": "",
+              "documentation": "HTTP 8080: REST /api",
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "a8dba6c15bc1444abc30b0ad63d355e3",
+                "_parent": {
+                  "$ref": "6d0bf11dfb8c42a8bdb55ea9c6a33658"
+                },
+                "reference": {
+                  "$ref": "a95ec2cb519f49ba9387a435b154ca4e"
+                },
+                "navigable": "unspecified"
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "6a6b72fc42a440319b25b6220b127b2f",
+                "_parent": {
+                  "$ref": "6d0bf11dfb8c42a8bdb55ea9c6a33658"
+                },
+                "reference": {
+                  "$ref": "49e18ff037ea4c028c6307292ab31e3a"
+                },
+                "navigable": "unspecified"
+              }
+            },
+            {
+              "_type": "UMLCommunicationPath",
+              "_id": "09b35351bd4f48a4b74231588ad742aa",
+              "_parent": {
+                "$ref": "5d593ad381e64c29a7d34078d2ad543a"
+              },
+              "name": "",
+              "documentation": "HTTP 9000: чтение медиа через /gas-media",
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "52fd54e700b24894bf7645661d2c6d5c",
+                "_parent": {
+                  "$ref": "09b35351bd4f48a4b74231588ad742aa"
+                },
+                "reference": {
+                  "$ref": "a95ec2cb519f49ba9387a435b154ca4e"
+                },
+                "navigable": "unspecified"
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "d22555d188f949c78d0e9a462d3ab3ee",
+                "_parent": {
+                  "$ref": "09b35351bd4f48a4b74231588ad742aa"
+                },
+                "reference": {
+                  "$ref": "5f0c20adcf5e4f61919cbbdc276e6fd9"
+                },
+                "navigable": "unspecified"
+              }
+            },
+            {
+              "_type": "UMLCommunicationPath",
+              "_id": "c1ce1f7ba34f4df4b0e6e3c884efc95c",
+              "_parent": {
+                "$ref": "5d593ad381e64c29a7d34078d2ad543a"
+              },
+              "name": "",
+              "documentation": "S3 API по HTTP 9000: запись и удаление медиа",
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "ce0b49d59a2a462e818e00e7d0a5897c",
+                "_parent": {
+                  "$ref": "c1ce1f7ba34f4df4b0e6e3c884efc95c"
+                },
+                "reference": {
+                  "$ref": "49e18ff037ea4c028c6307292ab31e3a"
+                },
+                "navigable": "unspecified"
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "06fa24a368c545d4957702f01797cbf5",
+                "_parent": {
+                  "$ref": "c1ce1f7ba34f4df4b0e6e3c884efc95c"
+                },
+                "reference": {
+                  "$ref": "5f0c20adcf5e4f61919cbbdc276e6fd9"
+                },
+                "navigable": "unspecified"
+              }
+            },
+            {
+              "_type": "UMLCommunicationPath",
+              "_id": "c2f282683f724aada83bc3fdd18e0cdc",
+              "_parent": {
+                "$ref": "5d593ad381e64c29a7d34078d2ad543a"
+              },
+              "name": "",
+              "documentation": "PostgreSQL по TCP 5432",
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "b9fefcb33582435ca8b8f4ab08b18e31",
+                "_parent": {
+                  "$ref": "c2f282683f724aada83bc3fdd18e0cdc"
+                },
+                "reference": {
+                  "$ref": "49e18ff037ea4c028c6307292ab31e3a"
+                },
+                "navigable": "unspecified"
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "cc301f85e9fa4d8c95d678feb53b2b40",
+                "_parent": {
+                  "$ref": "c2f282683f724aada83bc3fdd18e0cdc"
+                },
+                "reference": {
+                  "$ref": "b6e3776de9774d21ae359c7614cd303c"
+                },
+                "navigable": "unspecified"
+              }
+            },
+            {
+              "_type": "UMLCommunicationPath",
+              "_id": "891b7d22a263474689610a28e22c3616",
+              "_parent": {
+                "$ref": "5d593ad381e64c29a7d34078d2ad543a"
+              },
+              "name": "",
+              "documentation": "RESP по TCP 6379",
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "f836f6637c0945d69d8ea6168f1a287c",
+                "_parent": {
+                  "$ref": "891b7d22a263474689610a28e22c3616"
+                },
+                "reference": {
+                  "$ref": "49e18ff037ea4c028c6307292ab31e3a"
+                },
+                "navigable": "unspecified"
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "ac2e6f0003a843f78e9243cb31568944",
+                "_parent": {
+                  "$ref": "891b7d22a263474689610a28e22c3616"
+                },
+                "reference": {
+                  "$ref": "b338805ac47c4220b8df02228109035d"
+                },
+                "navigable": "unspecified"
+              }
+            }
+          ]
         }
       ],
       "_parent": {
@@ -9592,8 +10690,8 @@
               "parentStyle": false,
               "left": 40,
               "top": 485,
-              "width": 320,
-              "height": 101,
+              "width": 355,
+              "height": 120,
               "nameLabel": {
                 "$ref": "1e2daa2822144e4dabd20925433f134a"
               },
@@ -9678,7 +10776,7 @@
               "parentStyle": false,
               "left": 485,
               "top": 485,
-              "width": 320,
+              "width": 295,
               "height": 79,
               "nameLabel": {
                 "$ref": "e39156bb215548d4b27c3f1d6e8c5ecb"
@@ -9862,7 +10960,7 @@
                 "$ref": "7de1ed957429438eb9cd493fc74ef94b"
               },
               "lineStyle": 2,
-              "points": "485:515;360:515",
+              "points": "485:534;395:534",
               "nameLabel": {
                 "$ref": "71b1b098f0c4447686aea025a532bbff"
               },
@@ -10192,7 +11290,7 @@
           "_parent": {
             "$ref": "c3f5fed34e184d518714c17545e660ba"
           },
-          "documentation": "UNIQUE(user_id, gas_id): один лайк пользователя на газ."
+          "documentation": "PRIMARY KEY (id). UNIQUE (user_id, gas_id)."
         },
         {
           "_type": "ERDEntity",
@@ -10322,6 +11420,20 @@
           "columns": [
             {
               "_type": "ERDColumn",
+              "_id": "50affb852bdf41e6ab8ea43f9dfbb1f6",
+              "_parent": {
+                "$ref": "ed003481c3434508996694e23270d992"
+              },
+              "name": "id",
+              "type": "INTEGER",
+              "length": 0,
+              "primaryKey": true,
+              "foreignKey": false,
+              "nullable": false,
+              "unique": false
+            },
+            {
+              "_type": "ERDColumn",
               "_id": "dfd67e2d6e3447cc9809a05ec1475476",
               "_parent": {
                 "$ref": "ed003481c3434508996694e23270d992"
@@ -10329,7 +11441,7 @@
               "name": "gas_id",
               "type": "INTEGER",
               "length": 0,
-              "primaryKey": true,
+              "primaryKey": false,
               "foreignKey": true,
               "nullable": false,
               "unique": false
@@ -10343,7 +11455,7 @@
               "name": "attribute_id",
               "type": "INTEGER",
               "length": 0,
-              "primaryKey": true,
+              "primaryKey": false,
               "foreignKey": true,
               "nullable": false,
               "unique": false
@@ -10362,7 +11474,8 @@
               "nullable": false,
               "unique": false
             }
-          ]
+          ],
+          "documentation": "PRIMARY KEY (id). UNIQUE (gas_id, attribute_id)."
         },
         {
           "_type": "ERDEntity",
@@ -10546,9 +11659,9 @@
               ],
               "font": "Arial;13;0",
               "left": 155,
-              "top": 85,
+              "top": 52,
               "width": 620,
-              "height": 408,
+              "height": 354,
               "nameCompartment": {
                 "$ref": "4566f30693e64434b388cee2f8302434"
               }
@@ -10712,10 +11825,10 @@
               ],
               "font": "Arial;13;0",
               "containerChangeable": true,
-              "left": 20,
-              "top": 215,
-              "width": 94,
-              "height": 90,
+              "left": 16,
+              "top": 195,
+              "width": 114,
+              "height": 92,
               "nameCompartment": {
                 "$ref": "018578bdca604f66a136d6111322ce46"
               },
@@ -10894,10 +12007,10 @@
               ],
               "font": "Arial;13;0",
               "containerChangeable": true,
-              "left": 820,
-              "top": 215,
-              "width": 94,
-              "height": 90,
+              "left": 794,
+              "top": 195,
+              "width": 114,
+              "height": 92,
               "nameCompartment": {
                 "$ref": "3271b83ae84345ec96e44bebed8bae99"
               },
@@ -11092,10 +12205,10 @@
               ],
               "font": "Arial;13;0",
               "containerChangeable": true,
-              "left": 205,
-              "top": 145,
-              "width": 225,
-              "height": 52,
+              "left": 220,
+              "top": 93,
+              "width": 192,
+              "height": 50,
               "nameCompartment": {
                 "$ref": "acb09812b90b4aa1aeb681e3db3f1e56"
               },
@@ -11351,7 +12464,7 @@
                 "$ref": "748f81f756424904b5048a344965e960"
               },
               "lineStyle": 1,
-              "points": "114:260;205:171",
+              "points": "114:230;220:120",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "264be3e319ed44079c051cdc8cae7eb4"
@@ -11562,10 +12675,10 @@
               ],
               "font": "Arial;13;0",
               "containerChangeable": true,
-              "left": 205,
-              "top": 223,
-              "width": 225,
-              "height": 52,
+              "left": 220,
+              "top": 165,
+              "width": 192,
+              "height": 50,
               "nameCompartment": {
                 "$ref": "186a17df50e9468f8a873f588a8b7e59"
               },
@@ -11821,7 +12934,7 @@
                 "$ref": "748f81f756424904b5048a344965e960"
               },
               "lineStyle": 1,
-              "points": "114:260;205:249",
+              "points": "114:230;220:192",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "7186d007695745a0a66b74e95d10a802"
@@ -12032,10 +13145,10 @@
               ],
               "font": "Arial;13;0",
               "containerChangeable": true,
-              "left": 205,
-              "top": 301,
-              "width": 225,
-              "height": 52,
+              "left": 220,
+              "top": 237,
+              "width": 192,
+              "height": 50,
               "nameCompartment": {
                 "$ref": "023a8cf43c0b4b2fb0d40e18976e307e"
               },
@@ -12291,7 +13404,7 @@
                 "$ref": "748f81f756424904b5048a344965e960"
               },
               "lineStyle": 1,
-              "points": "114:260;205:327",
+              "points": "114:230;220:264",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "6aad05109767451fb45fb052099cecf3"
@@ -12502,10 +13615,10 @@
               ],
               "font": "Arial;13;0",
               "containerChangeable": true,
-              "left": 205,
-              "top": 379,
-              "width": 225,
-              "height": 52,
+              "left": 220,
+              "top": 309,
+              "width": 192,
+              "height": 50,
               "nameCompartment": {
                 "$ref": "5f9c2710d1d943ecae33dfbcf45abc8b"
               },
@@ -12761,7 +13874,7 @@
                 "$ref": "748f81f756424904b5048a344965e960"
               },
               "lineStyle": 1,
-              "points": "114:260;205:405",
+              "points": "114:230;220:336",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "2874a6c791834763bfac56297a8af4bd"
@@ -12972,10 +14085,10 @@
               ],
               "font": "Arial;13;0",
               "containerChangeable": true,
-              "left": 495,
-              "top": 145,
-              "width": 225,
-              "height": 52,
+              "left": 510,
+              "top": 93,
+              "width": 192,
+              "height": 50,
               "nameCompartment": {
                 "$ref": "b97e52afbe8c4c4c964e22cb0eb790eb"
               },
@@ -13231,7 +14344,7 @@
                 "$ref": "41995d6e955b4a3292fa236477ca24e5"
               },
               "lineStyle": 1,
-              "points": "820:260;720:171",
+              "points": "794:230;702:120",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "8f06ee800efd467f922fa3422fb0d818"
@@ -13442,10 +14555,10 @@
               ],
               "font": "Arial;13;0",
               "containerChangeable": true,
-              "left": 495,
-              "top": 223,
-              "width": 225,
-              "height": 52,
+              "left": 510,
+              "top": 165,
+              "width": 192,
+              "height": 50,
               "nameCompartment": {
                 "$ref": "ee43c4035f024a3f9da571d0ec30372d"
               },
@@ -13701,7 +14814,7 @@
                 "$ref": "41995d6e955b4a3292fa236477ca24e5"
               },
               "lineStyle": 1,
-              "points": "820:260;720:249",
+              "points": "794:230;702:192",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "3acb00be151f4b40aad247f8f05f208c"
@@ -13912,10 +15025,10 @@
               ],
               "font": "Arial;13;0",
               "containerChangeable": true,
-              "left": 495,
-              "top": 301,
-              "width": 225,
-              "height": 52,
+              "left": 510,
+              "top": 237,
+              "width": 192,
+              "height": 50,
               "nameCompartment": {
                 "$ref": "023d001aa2914855a09fc205fda6928c"
               },
@@ -14171,7 +15284,7 @@
                 "$ref": "41995d6e955b4a3292fa236477ca24e5"
               },
               "lineStyle": 1,
-              "points": "820:260;720:327",
+              "points": "794:230;702:264",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "f73eff46474846e39407ee5164a5d6d0"
@@ -14382,10 +15495,10 @@
               ],
               "font": "Arial;13;0",
               "containerChangeable": true,
-              "left": 495,
-              "top": 379,
-              "width": 225,
-              "height": 52,
+              "left": 510,
+              "top": 309,
+              "width": 192,
+              "height": 50,
               "nameCompartment": {
                 "$ref": "b3f08425278947fa86687edb23f04612"
               },
@@ -14641,7 +15754,7 @@
                 "$ref": "41995d6e955b4a3292fa236477ca24e5"
               },
               "lineStyle": 1,
-              "points": "820:260;720:405",
+              "points": "794:230;702:336",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "449d675535044ce4926f16b8e5face3f"
@@ -14759,7 +15872,7 @@
                 "$ref": "41995d6e955b4a3292fa236477ca24e5"
               },
               "lineStyle": 2,
-              "points": "865:215;865:42;67:42;67:215",
+              "points": "851:195;851:26;73:26;73:195",
               "showVisibility": true,
               "nameLabel": {
                 "$ref": "8f3f7652e6a147b0ae745acef94866e6"
@@ -14779,7 +15892,7 @@
           "_parent": {
             "$ref": "b7498ec3676c47bbb6395920d92241a9"
           },
-          "name": "Газовый каталог React"
+          "name": "Газовый каталог для сотрудников лабораторий"
         },
         {
           "_type": "UMLActor",
@@ -14787,7 +15900,7 @@
           "_parent": {
             "$ref": "b7498ec3676c47bbb6395920d92241a9"
           },
-          "name": "Посетитель",
+          "name": "Гость",
           "ownedElements": [
             {
               "_type": "UMLAssociation",
@@ -15036,7 +16149,7 @@
           "_parent": {
             "$ref": "b7498ec3676c47bbb6395920d92241a9"
           },
-          "name": "Смотреть и фильтровать газы"
+          "name": "Фильтровать каталог газов"
         },
         {
           "_type": "UMLUseCase",
@@ -15044,7 +16157,7 @@
           "_parent": {
             "$ref": "b7498ec3676c47bbb6395920d92241a9"
           },
-          "name": "Листать ленту"
+          "name": "Просматривать ленту газов"
         },
         {
           "_type": "UMLUseCase",
@@ -15052,7 +16165,7 @@
           "_parent": {
             "$ref": "b7498ec3676c47bbb6395920d92241a9"
           },
-          "name": "Читать характеристики"
+          "name": "Смотреть характеристики"
         },
         {
           "_type": "UMLUseCase",
@@ -15068,7 +16181,7 @@
           "_parent": {
             "$ref": "b7498ec3676c47bbb6395920d92241a9"
           },
-          "name": "Добавлять и публиковать газы"
+          "name": "Создать и опубликовать газ"
         },
         {
           "_type": "UMLUseCase",
@@ -15076,7 +16189,7 @@
           "_parent": {
             "$ref": "b7498ec3676c47bbb6395920d92241a9"
           },
-          "name": "Ставить и снимать лайки"
+          "name": "Поставить или снять лайк"
         },
         {
           "_type": "UMLUseCase",
@@ -15084,7 +16197,7 @@
           "_parent": {
             "$ref": "b7498ec3676c47bbb6395920d92241a9"
           },
-          "name": "Удалять свои карточки"
+          "name": "Удалить свой газ"
         },
         {
           "_type": "UMLUseCase",

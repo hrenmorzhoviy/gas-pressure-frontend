@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import type { ChangeEvent, SubmitEventHandler } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { fallbackImage, fallbackVideo } from '../components/mediaFallback'
+import { defaultGasImage, defaultGasVideo, fallbackImage, fallbackVideo } from '../components/mediaFallback'
 import type { GasCard } from '../generated'
 import { gasMediaUrl } from '../modules/gasApi'
 import { useAppDispatch, useGasBusy } from '../modules/gasHooks'
@@ -98,24 +98,26 @@ export function AddPage() {
     {error && <p className="form-message" role="alert">{error}</p>}
     {draft !== undefined && <form key={draft?.id ?? 'new'} onSubmit={draft ? publish : save}>
       <fieldset disabled={busy}>
-        <section className="add-section">
-          <h2>Изображение</h2>
-          <img className="add-preview" onError={fallbackImage} alt={draft?.name ?? 'Предпросмотр изображения'}
-            src={imagePreview || gasMediaUrl(draft?.image_url ?? '', '/default.png')} />
-          {!draft && <label className="file-field-custom">
-            <input type="file" accept="image/*" aria-label="Изображение" onChange={event => chooseMedia(event, 'image')} />
-            <span className="file-button">Выбрать файл</span><span className="file-name">{image?.name ?? 'Файл не выбран'}</span>
-          </label>}
-        </section>
-        <section className="add-section">
-          <h2>Видео</h2>
-          <video className="add-preview" controls preload="metadata" playsInline onError={fallbackVideo}
-            src={videoPreview || gasMediaUrl(draft?.video_url ?? '', '/default.mp4')} />
-          {!draft && <label className="file-field-custom">
-            <input type="file" accept="video/*" aria-label="Видео" onChange={event => chooseMedia(event, 'video')} />
-            <span className="file-button">Выбрать файл</span><span className="file-name">{video?.name ?? 'Файл не выбран'}</span>
-          </label>}
-        </section>
+        <div className="add-media-grid">
+          <section className="add-section">
+            <h2>Изображение</h2>
+            <img className="add-preview" onError={fallbackImage} alt={draft?.name ?? 'Предпросмотр изображения'}
+              src={imagePreview || gasMediaUrl(draft?.image_url ?? '', defaultGasImage)} />
+            {!draft && <label className="file-field-custom">
+              <input type="file" accept="image/*" aria-label="Изображение" onChange={event => chooseMedia(event, 'image')} />
+              <span className="file-button">Выбрать файл</span><span className="file-name">{image?.name ?? 'Файл не выбран'}</span>
+            </label>}
+          </section>
+          <section className="add-section">
+            <h2>Видео</h2>
+            <video className="add-preview" controls preload="metadata" playsInline onError={fallbackVideo}
+              src={videoPreview || gasMediaUrl(draft?.video_url ?? '', defaultGasVideo)} />
+            {!draft && <label className="file-field-custom">
+              <input type="file" accept="video/*" aria-label="Видео" onChange={event => chooseMedia(event, 'video')} />
+              <span className="file-button">Выбрать файл</span><span className="file-name">{video?.name ?? 'Файл не выбран'}</span>
+            </label>}
+          </section>
+        </div>
         {draft ? <>
           <p className="field-label">{draft.name}</p>
           <label className="field-label" htmlFor="description">Краткое описание газа</label>

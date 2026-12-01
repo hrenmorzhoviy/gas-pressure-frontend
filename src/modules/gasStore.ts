@@ -7,24 +7,37 @@ import type { Gas } from '../types'
 import type { GasUser } from './gasApi'
 import { apiMessage, apiStatus, usingMocks } from './gasApi'
 import { GASES } from './mock'
+import { isPagesDemo } from './gasMode'
 
 type ThunkConfig = { rejectValue: string }
 type GasSource = 'api' | 'mock'
+
+function mockCatalog(filter: MassRange | null): { cards: Gas[]; source: 'mock' } {
+  const cards = filter
+    ? GASES.filter(gas => gas.molar_mass != null && gas.molar_mass >= filter.min && gas.molar_mass <= filter.max)
+    : GASES
+  return { cards, source: 'mock' }
+}
+
+function mockFeed(gasId?: number, next?: boolean): { card: Gas | null; source: 'mock' } {
+  const card = next
+    ? GASES.find(gas => gas.id > (gasId ?? 0)) ?? GASES[0]
+    : gasId == null ? GASES[0] : GASES.find(gas => gas.id === gasId)
+  return { card: card ?? null, source: 'mock' }
+}
 
 export const loadGasCatalog = createAsyncThunk<
   { cards: Gas[]; source: GasSource },
   { filter: MassRange | null; guest: boolean },
   ThunkConfig
 >('gases/catalog', async ({ filter, guest }, { rejectWithValue }) => {
+  if (isPagesDemo) return mockCatalog(filter)
   try {
     const cards = await GasesService.listGases({ molarMassMin: filter?.min, molarMassMax: filter?.max })
     return { cards, source: 'api' }
   } catch (error) {
     if (!usingMocks(error, guest)) return rejectWithValue(apiMessage(error))
-    const cards = filter
-      ? GASES.filter(gas => gas.molar_mass != null && gas.molar_mass >= filter.min && gas.molar_mass <= filter.max)
-      : GASES
-    return { cards, source: 'mock' }
+    return mockCatalog(filter)
   }
 })
 
@@ -33,16 +46,14 @@ export const loadGasFeed = createAsyncThunk<
   { gasId?: number; next?: boolean; guest: boolean },
   ThunkConfig
 >('gases/feed', async ({ gasId, next, guest }, { rejectWithValue }) => {
+  if (isPagesDemo) return mockFeed(gasId, next)
   try {
     const { likes, ...gas } = await GasesService.getGasFeed({ gasId, next })
     return { card: { ...gas, likes_count: likes }, source: 'api' }
   } catch (error) {
     if (apiStatus(error) === 404) return { card: null, source: 'api' }
     if (!usingMocks(error, guest)) return rejectWithValue(apiMessage(error))
-    const card = next
-      ? GASES.find(gas => gas.id > (gasId ?? 0)) ?? GASES[0]
-      : gasId == null ? GASES[0] : GASES.find(gas => gas.id === gasId)
-    return { card: card ?? null, source: 'mock' }
+    return mockFeed(gasId, next)
   }
 })
 

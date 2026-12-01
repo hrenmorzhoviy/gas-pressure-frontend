@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useNavigate, useParams, Link } from 'react-router-dom'
-import { fallbackImage, fallbackVideo } from '../components/mediaFallback'
+import { defaultGasImage, defaultGasVideo, fallbackImage, fallbackVideo } from '../components/mediaFallback'
 import { gasMediaUrl } from '../modules/gasApi'
 import { useAppDispatch, useAppSelector, useGasBusy } from '../modules/gasHooks'
 import { loadGasFeed, setGasLike } from '../modules/gasStore'
@@ -42,13 +42,14 @@ export function ReelsPage() {
     {!busy && <><h1>{error || 'Газ не найден'}</h1><Link to="/gases" className="btn-filter">К списку газов</Link></>}
   </main>
   const liked = !guest && gas.is_liked === 1
-  const image = gasMediaUrl(gas.image_url, '/default.png')
+  const image = gasMediaUrl(gas.image_url, defaultGasImage)
   return <main className="feed-page">
-    <video key={gas.id} className="feed-video" src={gasMediaUrl(gas.video_url, '/default.mp4')} poster={image} autoPlay muted loop playsInline onError={fallbackVideo}/>
+    <video key={gas.id} className="feed-video" src={gasMediaUrl(gas.video_url, defaultGasVideo)} poster={image} autoPlay muted loop playsInline onError={fallbackVideo}/>
     <img className="feed-img-fallback" src={image} alt="" onError={fallbackImage}/>
     <div className="feed-gradient"/>
     <div className="feed-overlay">
       <div className="feed-left">
+        <Link className="feed-back" to="/gases">← К списку газов</Link>
         <h1 className="feed-gas-name">{gas.name}</h1>
         {source === 'mock' && <p className="feed-status">Демонстрационные данные</p>}
         {likeError && <p className="feed-status" role="alert">{likeError}</p>}

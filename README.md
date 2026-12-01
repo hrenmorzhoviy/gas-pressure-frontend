@@ -1,4 +1,47 @@
-# Газовый каталог — лабораторная работа 6
+# Газовый каталог — лабораторная работа 7
+
+## ЛР‑7. Два режима запуска
+
+### PWA с демонстрационными данными
+
+```sh
+npm ci
+npm run build:pages
+npm run preview:pages
+```
+
+Для локальной проверки откройте `http://localhost:4173/gas-pressure-frontend/`. В репозитории фронтенда настройте **Settings → Pages → Deploy from a branch → `gh-pages` → `/ (root)`**. Ветка появится после команды `npm run deploy:pages`. Публикация отправляет статическую сборку в `gh-pages` на `origin`. Готовая страница для демонстрации открывается по адресу `https://hrenmorzhoviy.github.io/gas-pressure-frontend/`.
+
+Откройте каталог на телефоне и установите приложение через меню браузера. Примените фильтр по молярной массе, откройте любую карточку и нажмите «К списку газов». Сохраняются выбранный диапазон и отфильтрованный список. Маршрут карточки с `#` открывается и при прямом переходе по ссылке. В этом режиме каталог и лента читают встроенные данные. Service worker загружает файлы сборки для работы без сети.
+
+### Живой каталог по HTTPS
+
+Сначала запустите [бэкенд для ЛР‑7](https://github.com/hrenmorzhoviy/gas-pressure-backend) с `SESSION_COOKIE_SECURE=true`. Далее в каталоге фронтенда:
+
+```sh
+npm ci
+mkdir -p .certs
+LAN_IP=192.168.1.23 # замените на IPv4 ноутбука в сети телефона
+mkcert -cert-file .certs/gas-lab7.pem -key-file .certs/gas-lab7-key.pem localhost 127.0.0.1 "$LAN_IP"
+npm run dev:lan
+```
+
+Команда `mkcert` выпускает серверный сертификат на указанный IP и `localhost`. Для проверки установите публичный сертификат `rootCA.pem` из каталога, который покажет `mkcert -CAROOT`, на своих демонстрационных устройствах и включите доверие к нему. Файлы ключей оставьте на ноутбуке. Откройте `https://<IPv4 ноутбука>:3000`, войдите под зарегистрированным пользователем и покажите список, ленту с характеристиками и форму добавления.
+
+Vite принимает HTTPS на порту 3000 и пересылает `/api` на FastAPI, а `/gas-media` на Silo. В браузере оба запроса идут на тот же HTTPS-адрес. Адреса серверов и пути сертификата можно задать в `.env.local` переменными `GAS_API_TARGET`, `GAS_MEDIA_TARGET`, `GAS_TLS_CERT` и `GAS_TLS_KEY`.
+
+При запуске Vite в WSL 2 с сетью NAT Windows по умолчанию пересылает локальные подключения. Для доступа с телефона добавьте переадресацию порта 3000 на адрес WSL и правило для локальной подсети в PowerShell от администратора. Укажите Wi‑Fi IPv4 ноутбука в `$lanIp`.
+
+```powershell
+$lanIp = '192.168.1.23'
+$wslIp = (wsl.exe -d Ubuntu-24.04 hostname -I).Trim().Split(' ')[0]
+netsh interface portproxy add v4tov4 listenaddress=$lanIp listenport=3000 connectaddress=$wslIp connectport=3000
+New-NetFirewallRule -Name 'GasLab7Https' -DisplayName 'Gas Lab 7 HTTPS' -Direction Inbound -Action Allow -Protocol TCP -LocalAddress $lanIp -LocalPort 3000 -RemoteAddress LocalSubnet -Profile Private
+```
+
+Адрес WSL может меняться после перезапуска. Удалить переадресацию и правило после показа можно командами `netsh interface portproxy delete v4tov4 listenaddress=$lanIp listenport=3000` и `Remove-NetFirewallRule -Name 'GasLab7Https'`. Подробности есть в [документации WSL](https://learn.microsoft.com/windows/wsl/networking#default-networking-mode-nat).
+
+## Возможности ЛР‑6
 
 React, TypeScript, React-Bootstrap, Redux Toolkit и Axios. Бэкенд расположен в соседнем каталоге `gas-pressure-backend`. Для просмотра нужны Node.js 22.12+ и браузер.
 

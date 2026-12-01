@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { MassFilter } from '../components/MassFilter'
-import { fallbackImage } from '../components/mediaFallback'
+import { fallbackImage, gasPlaceholder } from '../components/mediaFallback'
 import { gasMediaUrl } from '../modules/gasApi'
 import { useAppDispatch, useAppSelector, useGasBusy } from '../modules/gasHooks'
 import { applyMassFilter, changeMassFilter, deleteGas, loadGasCatalog } from '../modules/gasStore'
@@ -39,7 +39,7 @@ export function CatalogPage() {
       {catalog.cards.map(gas => <div className="gas-card-wrap" key={gas.id}>
         <Link className="gas-card-link" to={`/feed/${gas.id}`}>
           <article className="gas-card">
-            <img className="gas-card-img" src={gasMediaUrl(gas.image_url, '/placeholder.svg')} onError={fallbackImage} alt={gas.name}/>
+            <img className="gas-card-img" src={gasMediaUrl(gas.image_url, gasPlaceholder)} onError={fallbackImage} alt={gas.name}/>
             <div className="gas-card-body">
               <h2 className="gas-card-name">{gas.name}</h2>
               {gas.molar_mass != null && <p className="gas-card-meta">М = {gas.molar_mass.toFixed(3)} г/моль</p>}

@@ -901,3 +901,59 @@ video.add-preview { object-fit:contain; background:#0b1b32; }
 .gas-attribute-row .add-input {
   flex: 1 1 130px;
 }
+
+/* Адаптивность ЛР-7 поверх оформления ЛР-6. */
+.add-page fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+}
+
+.add-media-grid {
+    display: grid;
+    gap: 16px;
+}
+
+.add-media-grid .add-section {
+    min-width: 0;
+}
+
+.feed-back {
+    display: inline-block;
+    color: #fff;
+    padding-block: 0.5rem;
+    font-size: 0.875rem;
+    text-underline-offset: 0.2em;
+}
+
+.feed-back:hover {
+    color: #fff;
+}
+
+@media (max-width: 349px) {
+    .gases-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .feed-right {
+        flex-basis: 92px;
+    }
+}
+
+@media (min-width: 768px) {
+    .app-shell,
+    .bottom-nav {
+        width: min(100%, 460px);
+    }
+
+    .add-media-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-height: 480px) {
+    .feed-page {
+        min-height: 280px;
+    }
+}
